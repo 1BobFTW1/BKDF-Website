@@ -1,0 +1,5 @@
+# Seite ist noch nicht offiziell live: alle Crawler aussperren.
+# VOR dem Launch ersetzen (zusammen mit dem Meta-Robots-Tag in Base.astro
+# und dem X-Robots-Tag-Header in vercel.json)!
+User-agent: *
+Disallow: /

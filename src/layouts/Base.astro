@@ -23,6 +23,9 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {/* Seite ist noch nicht offiziell live: Suchmaschinen komplett aussperren.
+        VOR dem Launch entfernen (zusammen mit robots.txt + vercel.json-Header)! */}
+    <meta name="robots" content="noindex, nofollow" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" id="favicon" />
     <script is:inline>
       // SYNCHRON vor dem ersten Paint: .motion gated alle Einblende-Styles.
